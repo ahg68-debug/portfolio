@@ -7,12 +7,9 @@
 
 
 # Site Settings
-File Name                    : Aaron's MAE Portfolio
-Name                     : Aaron Hunt Grgurovic
-# One line about you. It appears under your name on the home page, and it is
-# what search engines and messaging apps show when someone shares your link.
-Mechanical engineering student-cadet-athlete with experience in structural design, prototyping, and technical problem solving interested in aerospace.: "Mechanical engineering student at Cornell. [What you like working on.]"
-
+title: "Aaron's MAE Portfolio"
+name: "Aaron Hunt Grgurovic"
+description: "Mechanical engineering student-cadet-athlete with experience in structural design, prototyping, and technical problem solving interested in aerospace."
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
