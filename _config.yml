@@ -7,11 +7,12 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+Aaron's MAE Portfolio                    : Your Name
+Aaron Hunt Grgurovic                     : Your Name
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+Mechanical engineering student-cadet-athlete with experience in structural design, prototyping, and technical problem solving interested in aerospace.
+              : "Mechanical engineering student at Cornell. [What you like working on.]"
 
 # Theme and Style
 theme: jekyll-theme-minimal
