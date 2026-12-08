@@ -11,7 +11,7 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: Studying mechanical engineering and interested in the aerospace industry
+Studying mechanical engineering and interested in the aerospace industry
 
 ---
 
