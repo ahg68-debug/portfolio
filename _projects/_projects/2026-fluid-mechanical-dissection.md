@@ -5,7 +5,7 @@ description: A team dissection and analysis of a Honda HHT25 weed whacker
 technologies:
   - Mechanical dissection
   - Fluid mechanics
-featured: false
+featured: true
 ---
 
 ## Project overview
